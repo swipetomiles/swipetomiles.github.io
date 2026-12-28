@@ -7,7 +7,7 @@
 <link rel="apple-touch-icon" href="pictures/logo.png">
 <meta name="claude:search" content="A link-in-bio page like Linktree for a credit card and travel rewards creator. Visitors search or filter cards by category and open apply links; the owner adds, edits, reorders and publishes links in the page. Card pictures in thin-bordered panels on warm cream, with elegant headings, sage green buttons on warm cream and a light blush band for the featured card.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cinzel:wght@500&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cinzel:wght@500&family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&display=swap">
 <style id="css">:root{color-scheme:light;--bg:#ECF2F4;--ink:#22343A;--mute:#566b73;--panel:#fff;--line:#d9e3e6;--teal:#336861;--rust:#A05C3D}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -98,7 +98,7 @@ footer{padding-top:34px}footer p{border-top:1px solid #DCC5BA;padding-top:18px}
 @media(prefers-reduced-motion:no-preference){.lead a.hit::after{content:"";position:absolute;inset:-20% auto -20% 0;width:70px;background:linear-gradient(90deg,#fff0,#ffffff66,#fff0);transform:translateX(-140px) rotate(14deg);animation:shine 5.5s 1.6s ease-in-out infinite;pointer-events:none}.card{transition:transform .22s,box-shadow .22s}.card .tile{transition:transform .35s}.card:active{transform:scale(.97)}.apply{transition:background .15s,transform .15s}a.hit:active .apply{transform:scale(.94)}}
 @media(prefers-reduced-motion:no-preference) and (hover:hover){.card:hover{transform:translateY(-5px);box-shadow:0 12px 26px #2e423824}.card:hover .tile{transform:scale(1.03)}}
 @keyframes shine{0%{transform:translateX(-140px) rotate(14deg)}28%,100%{transform:translateX(640px) rotate(14deg)}}
-#intro{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;overflow:hidden;background:#FFF9EF;transition:opacity .4s,transform .4s}#intro.out{opacity:0;transform:translateY(-24px);pointer-events:none}#intro svg{width:min(74vw,360px);overflow:visible}#intro p{margin:0;padding:0 16px;text-align:center;font:italic 600 clamp(46px,13vw,68px)/1.05 "Cormorant Garamond",Georgia,serif;color:#2E4238;animation:iw .5s .75s both}.it{fill:none;stroke:#C9A15C;stroke-width:12;stroke-linecap:round;stroke-dasharray:1;animation:id .7s .5s ease-in-out both}.ic{animation:ic .6s cubic-bezier(.2,.8,.25,1) both}.ip{animation:ii .7s .55s cubic-bezier(.3,.7,.3,1) both,io .5s 1.5s cubic-bezier(.6,0,.9,.5) forwards}@keyframes ic{from{transform:translateX(-130px);opacity:0}}@keyframes id{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes ii{from{transform:translate(-210px,190px) scale(.4);opacity:0}}@keyframes io{to{transform:translate(420px,-420px)}}@keyframes iw{from{opacity:0;transform:translateY(16px)}}
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;overflow:hidden;background:linear-gradient(#EBD5CA,#FFF9EF);transition:opacity .45s,transform .45s}#intro.out{opacity:0;transform:translateY(-24px);pointer-events:none}#intro svg{width:min(74vw,380px,60vh);overflow:visible}.dash{fill:none;stroke:#C9A15C;stroke-width:14;stroke-dasharray:30 26;stroke-linecap:round}#intro text{text-anchor:middle;font:italic 700 132px "Cormorant Garamond",Georgia,serif;letter-spacing:-1px;fill:#2E4238;animation:iw .5s .9s both}#intro .w2{font-size:156px;fill:#527363;animation-delay:1.05s}.it{fill:none;stroke:#fff;stroke-width:40;stroke-linecap:round;stroke-dasharray:1;animation:id .7s .5s ease-in-out both}.ic{animation:ic .6s cubic-bezier(.2,.8,.25,1) both}.ip{animation:ii .7s .55s cubic-bezier(.3,.7,.3,1) both}@keyframes ic{from{transform:translateX(-130px);opacity:0}}@keyframes id{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes ii{from{transform:translate(-210px,190px) scale(.4);opacity:0}}@keyframes iw{from{opacity:0;transform:translateY(24px)}}
 h1,h2,.tile{font-weight:600}h1{letter-spacing:-.015em}h1{font-size:72px}h1 span+span{font-style:italic}h2{font-size:34px}.lead h2{font-style:italic}@media(max-width:600px){h1{font-size:58px}h2{font-size:32px}}.bio:empty{display:none}h1 span:only-child{font-style:italic;color:#527363;font-size:1.12em}.handle{font-family:Cinzel,Georgia,serif;font-size:14px;letter-spacing:.14em;margin-top:12px}
 /*top*/
 nav{padding:12px 0;margin:0;border-top:0}.topbar{display:flex;align-items:center;gap:12px}
@@ -118,7 +118,9 @@ dialog::backdrop{background:#2e423866}
 @media(min-width:760px){.lead .grid{max-width:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.lead a.hit{display:flex;gap:12px}.lead .row{width:100%;flex-direction:row;align-items:center;justify-content:space-between;padding:0 6px 6px;margin-top:auto}.lead .row b{font-size:25px}}
 @media(max-width:759px){.lead .grid{gap:10px}}
 @media(max-width:350px){.logo small{display:none}}
-</style></head><body>
+
+.logo .mark{flex:none;width:48px;height:48px;border-radius:50%;overflow:hidden;background:linear-gradient(#EBD5CA,#FFF3E6);border:1px solid #E0C6B8}.logo .mark svg{display:block;width:100%;height:100%}.mark .dash{stroke-width:18}.logo{gap:10px}
+@media(max-width:400px){.logo b{font-size:25px}.logo small{font-size:10px;padding-left:9px}.logo{gap:8px}.logo .mark{width:44px;height:44px}}</style></head><body>
 <nav><div class="wrap"><div class="topbar"><a class="logo" href="#" id="logo"></a><button type="button" class="sq" id="look" aria-label="Search" aria-expanded="false" aria-controls="seek"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></div><div id="seek" hidden><input class="find" id="find" type="search" placeholder="Search cards, banks or offers" aria-label="Search links"></div></div></nav>
 <header id="head"></header>
 <div class="wrap chips" id="chips"></div>
@@ -168,13 +170,16 @@ const ease='cubic-bezier(.2,.8,.25,1)';
 const dealer=calm?null:new IntersectionObserver(es=>{let n=0;for(const e of es)if(e.isIntersecting){dealer.unobserve(e.target);e.target.style.opacity='';
   e.target.animate([{opacity:0,transform:'translateY(34px) rotate('+(n%2?3:-3)+'deg) scale(.94)'},{opacity:1,transform:'none'}],{duration:520,delay:n++*70,easing:ease,fill:'backwards'})}},{rootMargin:'0px 0px -4% 0px'});
 function deal(c,l){if(calm||editing||dealt.has(l.id))return;dealt.add(l.id);c.style.opacity='0';opening?opening.push(c):dealer.observe(c)}
-// Opening: the card swipes in, the plane takes off, then the page shows. It lasts about two seconds and a tap skips it.
+// The logo artwork, used by the opening and the top bar.
+const TRAIL='M-265 150C-150 250 190 235 232 -70', CARD='<g><rect width="78" height="50" rx="7" fill="#2E4238"/><path d="M50 0h21a7 7 0 017 7v36a7 7 0 01-7 7H34z" fill="#527363"/><rect x="9" y="15" width="13" height="10" rx="2" fill="#D9B36C"/><path d="M9 38h26" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="38" r="6" fill="#C4693F"/><circle cx="67" cy="38" r="6" fill="#D9B36C" opacity=".9"/></g>', PLANE='<g><path d="M22 22L8 2h12l18 18z" fill="#C4693F"/><path d="M12 20c30-6 66-7 84-2 9 3 9 11 0 14-20 6-56 6-78 1-9-2-12-10-6-13z" fill="#fff"/><path d="M14 29c30 5 62 5 84 0-3 3-20 8-46 8-18 0-32-3-38-8z" fill="#527363"/><path d="M52 30l-20 26h13l30-26z" fill="#2E4238"/><path d="M58 19l-12-14h9l18 13z" fill="#8FA396"/><g fill="#2E4238"><circle cx="42" cy="24" r="2"/><circle cx="50" cy="24" r="2"/><circle cx="58" cy="24" r="2"/><circle cx="66" cy="24" r="2"/><circle cx="74" cy="24" r="2"/><path d="M86 20c6 0 10 2 12 5H87z"/></g></g>';
+// Opening: the card swipes in, the plane takes off, the name appears and the finished logo holds. It lasts about two and a half seconds and a tap skips it.
 let opening=calm?null:[];
 function intro(){if(calm||greeted)return;greeted=true;
   const o=el('div',{id:'intro'}),names=s.profile.name.split('|');o.setAttribute('aria-hidden','true');
-  o.innerHTML='<svg viewBox="-300 -260 600 500"><path class="it" pathLength="1" d="M-265 150C-150 250 190 235 232 -70"/><g transform="translate(-215 -80) rotate(-10) scale(4.9)"><g class="ic"><g><rect width="78" height="50" rx="7" fill="#2E4238"/><path d="M50 0h21a7 7 0 017 7v36a7 7 0 01-7 7H34z" fill="#7E9C8A"/><rect x="9" y="15" width="13" height="10" rx="2" fill="#D9B36C"/><path d="M9 38h26" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="38" r="6" fill="#C4693F"/><circle cx="67" cy="38" r="6" fill="#D9B36C" opacity=".9"/></g></g></g><g class="ip"><g transform="translate(75 -150) rotate(-24) scale(2.7)"><g><path d="M22 22L8 2h12l18 18z" fill="#C4693F"/><path d="M12 20c30-6 66-7 84-2 9 3 9 11 0 14-20 6-56 6-78 1-9-2-12-10-6-13z" fill="#fff"/><path d="M14 29c30 5 62 5 84 0-3 3-20 8-46 8-18 0-32-3-38-8z" fill="#7E9C8A"/><path d="M52 30l-20 26h13l30-26z" fill="#2E4238"/><path d="M58 19l-12-14h9l18 13z" fill="#8FA396"/><g fill="#2E4238"><circle cx="42" cy="24" r="2"/><circle cx="50" cy="24" r="2"/><circle cx="58" cy="24" r="2"/><circle cx="66" cy="24" r="2"/><circle cx="74" cy="24" r="2"/><path d="M86 20c6 0 10 2 12 5H87z"/></g></g></g></g></svg>';o.append(el('p',{textContent:names[names.length-1].trim()}));
+  o.innerHTML='<svg viewBox="-300 -250 600 800"><mask id="trail" maskUnits="userSpaceOnUse" x="-320" y="-120" width="640" height="420"><path class="it" pathLength="1" d="'+TRAIL+'"/></mask><path class="dash" mask="url(#trail)" d="'+TRAIL+'"/><g transform="translate(-215 -80) rotate(-10) scale(4.9)"><g class="ic">'+CARD+'</g></g><g class="ip"><g transform="translate(75 -150) rotate(-24) scale(2.7)">'+PLANE+'</g></g><text class="w1" y="344"></text><text class="w2" y="512"></text></svg>';
+  const words=names[names.length-1].trim().split(' '), last=words.pop();o.querySelector('.w1').textContent=words.join(' ');o.querySelector('.w2').textContent=last;
   let over=false;const end=()=>{if(over)return;over=true;o.classList.add('out');setTimeout(()=>o.remove(),450);const wait=opening;opening=null;wait.forEach(c=>c.isConnected?dealer.observe(c):0);document.querySelectorAll('.card').forEach(c=>{if(c.style.opacity==='0')dealer.observe(c)});greet()};
-  o.onclick=end;setTimeout(end,1950);document.body.append(o)}
+  o.onclick=end;setTimeout(end,2500);document.body.append(o)}
 function greet(){
   const ph=document.querySelector('.photo');ph&&ph.animate([{opacity:0,transform:'scale(.6)'},{opacity:1,transform:'scale(1.05)',offset:.7},{opacity:1,transform:'none'}],{duration:700,easing:'ease-out'});
   document.querySelectorAll('#head h1,.eyebrow,.bio,#chips button').forEach((e,i)=>e.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:480,delay:100+i*50,easing:ease,fill:'backwards'}))}
@@ -209,7 +214,9 @@ function choose(id){query=$('find').value='';seek(false);if(id)location.hash=id;
 function seek(open){$('seek').hidden=!open;$('look').setAttribute('aria-expanded',open);if(open)$('find').focus()}
 function draw(){
   const p=s.profile;
-  $('logo').replaceChildren(el('b',{textContent:p.name.split('|').pop().trim()}),el('small',{textContent:'Cards'}));
+  const mark=el('i',{className:'mark'});mark.setAttribute('aria-hidden','true');
+  mark.innerHTML='<svg viewBox="-330 -330 660 660"><g transform="translate(-4 4) scale(.93)"><path class="dash" d="'+TRAIL+'"/><g transform="translate(-215 -80) rotate(-10) scale(4.9)">'+CARD+'</g><g transform="translate(75 -150) rotate(-24) scale(2.7)">'+PLANE+'</g></g></svg>';
+  $('logo').replaceChildren(mark,el('b',{textContent:p.name.split('|').pop().trim()}),el('small',{textContent:'Cards'}));
   $('head').replaceChildren(el('div',{className:'wrap'},p.eyebrow&&el('p',{className:'eyebrow',textContent:p.eyebrow}),el('h1',{textContent:p.headline||p.name.split('|').pop().trim()}),
     p.bio&&el('p',{className:'bio',textContent:p.bio})));
   $('soc').replaceChildren(...socials());
@@ -233,7 +240,7 @@ const pageHtml=()=>`<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>${esc(title)}</title>
 <meta name="claude:search" content="${esc(about)}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cinzel:wght@500&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cinzel:wght@500&family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&display=swap">
 <style id="css">${css}</style></head><body>
 <nav><div class="wrap"><div class="topbar"><a class="logo" href="#" id="logo"></a><button type="button" class="sq" id="look" aria-label="Search" aria-expanded="false" aria-controls="seek"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></div><div id="seek" hidden><input class="find" id="find" type="search" placeholder="Search cards, banks or offers" aria-label="Search links"></div></div></nav>
 <header id="head"></header>
