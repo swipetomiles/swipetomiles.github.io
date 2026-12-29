@@ -149,6 +149,9 @@ header{padding:24px 0 0}header .wrap{display:block;text-align:left;filter:drop-s
 .chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:18px 16px 20px;contain:paint}.chips button{padding:0 15px}
 .acts{gap:6px}.acts a{padding:0 4px;font-size:13.5px}}
 @media(max-width:350px){.find-btn span{display:none}.find-btn{padding:0 13px}}
+@media(min-width:701px){.pass{display:block;--m:radial-gradient(circle 14px at 0 50%,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 50%,#0000 97%,#000) right/50% 100% no-repeat}.pass .stub,.strip span+span{display:none}.strip{justify-content:center;padding-top:20px}.trip{padding:2px 52px 30px}
+.under{text-align:center;padding:20px 16px 0}.under b{font-size:15px;color:#7A6434}.under p{margin-top:3px;font-size:16px;color:var(--mute)}.chips{padding-top:20px}}
+@media(max-width:700px){.under{display:none}}
 /*info*/
 .one #head,.one #chips{display:none}.one main{min-height:0}
 .info{padding:14px 0 10px}.back{background:none;border:0;padding:0 8px 0 0;color:#527363}
@@ -288,7 +291,8 @@ function draw(){
     el('div',{className:'trip'},svg('route wide',route(620,84)),svg('route slim',route(320,64)),
       el('h1',{ariaLabel:p.name},el('span',{},w[0]),el('span',{},w[1]||'')),
       el('div',{className:'ends'},el('small',{textContent:'From your wallet'}),el('small',{textContent:'To the world'}))),
-    el('div',{className:'stub'},p.bio&&el('p',{className:'bio',textContent:p.bio})))));
+    el('div',{className:'stub'},p.bio&&el('p',{className:'bio',textContent:p.bio})))),
+    el('div',{className:'under'},el('b',{textContent:p.handle}),p.bio&&el('p',{textContent:p.bio})));
   $('soc').replaceChildren(...socials());
   $('foot').textContent=p.footer;
   drawList(); drawBar(); intro();
