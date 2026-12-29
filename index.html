@@ -362,6 +362,8 @@ $('look').onclick=()=>{const open=$('seek').hidden;if(!open&&query){query=$('fin
 $('logo').onclick=e=>{e.preventDefault();choose('');scrollTo(0,0)};
 document.addEventListener('click',e=>{if(e.target.closest?.('a.more')){lastY=scrollY;if(query){query=$('find').value='';seek(false)}}},true);
 if('scrollRestoration' in history)history.scrollRestoration='manual';
+// A reload always starts at the top of the full page. A link to one card or category still opens it.
+if(performance.getEntriesByType('navigation')[0]?.type==='reload'){if(location.hash)history.replaceState(null,'',location.pathname+location.search);scrollTo(0,0)}
 addEventListener('hashchange',()=>{const was=document.body.classList.contains('one'),y=backTo;drawList();if(was&&!document.body.classList.contains('one')){backTo=lastY=null;if(y!==null)scrollTo(0,y)}});
 draw();
 (async()=>{
