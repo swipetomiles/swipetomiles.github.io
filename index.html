@@ -128,6 +128,7 @@ dialog::backdrop{background:#2e423866}
 .lead .name b,.lead a.hit .name b{font:600 25px/1.08 "Cormorant Garamond",Georgia,serif}.lead a.hit{display:flex;flex-direction:column;gap:11px;align-items:stretch}
 @media(max-width:759px){.lead .card{display:grid;grid-template-columns:44% minmax(0,1fr);grid-template-rows:1fr auto;column-gap:12px;row-gap:9px}.lead .card{overflow:hidden}.lead a.hit{display:contents}.lead a.hit:focus-visible .tile{outline:3px solid #C9A15C;outline-offset:2px}.lead .tile{grid-row:1/3;align-self:center}.lead .name{align-self:end;padding:4px 4px 0 0}.lead .name b{font-size:23px}.lead .acts{grid-column:2;padding:0 3px 4px 0;align-self:start}}
 @media(max-width:700px){.acts{gap:6px}.acts a{padding:0 4px;font-size:13.5px}}
+.name small{line-height:1.38;margin-top:4px}@media(min-width:760px){.name small{font-size:13.5px}}
 footer p{max-width:none;text-align:center;text-wrap:balance}
 /*info*/
 .one #head,.one #chips{display:none}.one main{min-height:0}
@@ -176,7 +177,7 @@ function tile(l){
 function card(l,list){
   const go=()=>({href:okUrl(l.url)||'#',target:'_blank',rel:'noopener'});
   const a=el('a',{className:'hit',...go()},tile(l),
-    el('div',{className:'name'},el('b',{textContent:l.title}),l.note&&el('small',{textContent:l.note}),editing&&l.hidden&&el('small',{textContent:'Hidden from visitors'})));
+    el('div',{className:'name'},el('b',{textContent:l.title}),(l.info?.sum||l.note)&&el('small',{textContent:l.info?.sum||l.note}),editing&&l.hidden&&el('small',{textContent:'Hidden from visitors'})));
   const c=el('div',{className:'card'+(l.hidden?' off':'')},a,el('div',{className:'acts'},l.info&&el('a',{className:'more',href:'#'+infoId(l),textContent:'Details',ariaLabel:'Details of '+l.title}),el('a',{className:'apply',...go(),textContent:l.button||'Apply',ariaLabel:(l.button||'Apply')+' '+l.title})));
   if(editing){
     const at=list.indexOf(l), swap=n=>{const i=s.links.indexOf(l),j=s.links.indexOf(list[at+n]);[s.links[i],s.links[j]]=[s.links[j],s.links[i]];save()};
